@@ -412,9 +412,15 @@
    "Purchase": 1
   },
   "2026-12-07": {
-   "PageView": 6,
-   "ViewContent": 1
+   "PageView": 50,
+   "ViewContent": 10,
+   "ViewCategory": 3,
+   "AddToCart": 2,
+   "InitiateCheckout": 2
+  },
+  "2026-12-08": {
+   "PageView": 1
   }
  },
- "updated_at": "2026-12-07T09:54:11+00:00"
+ "updated_at": "2026-12-08T09:53:58+00:00"
 }
