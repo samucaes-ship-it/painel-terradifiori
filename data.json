@@ -443,9 +443,14 @@
    "InitiateCheckout": 1
   },
   "2026-12-12": {
-   "PageView": 3,
-   "ViewContent": 3
+   "PageView": 24,
+   "ViewContent": 8,
+   "AddToCart": 1
+  },
+  "2026-12-13": {
+   "PageView": 8,
+   "ViewCategory": 1
   }
  },
- "updated_at": "2026-12-12T09:54:04+00:00"
+ "updated_at": "2026-12-13T09:54:03+00:00"
 }
