@@ -465,10 +465,15 @@
    "AddToCart": 9
   },
   "2026-12-16": {
-   "PageView": 3,
-   "ViewCategory": 1,
-   "ViewContent": 1
+   "PageView": 21,
+   "ViewCategory": 3,
+   "ViewContent": 5,
+   "AddToCart": 1,
+   "InitiateCheckout": 1
+  },
+  "2026-12-17": {
+   "PageView": 1
   }
  },
- "updated_at": "2026-12-16T09:53:52+00:00"
+ "updated_at": "2026-12-17T09:53:59+00:00"
 }
