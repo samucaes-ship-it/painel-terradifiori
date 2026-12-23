@@ -505,10 +505,14 @@
    "ViewContent": 4
   },
   "2026-12-22": {
-   "PageView": 4,
+   "PageView": 17,
    "AddToCart": 2,
-   "ViewContent": 2
+   "ViewContent": 6,
+   "ViewCategory": 1
+  },
+  "2026-12-23": {
+   "PageView": 1
   }
  },
- "updated_at": "2026-12-22T09:54:11+00:00"
+ "updated_at": "2026-12-23T09:54:12+00:00"
 }
