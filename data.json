@@ -529,7 +529,14 @@
    "ViewContent": 14,
    "AddToCart": 5,
    "InitiateCheckout": 1
+  },
+  "2026-12-26": {
+   "PageView": 11,
+   "ViewCategory": 2
+  },
+  "2026-12-27": {
+   "PageView": 1
   }
  },
- "updated_at": "2026-12-26T09:54:05+00:00"
+ "updated_at": "2026-12-27T09:54:03+00:00"
 }
