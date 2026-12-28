@@ -535,8 +535,12 @@
    "ViewCategory": 2
   },
   "2026-12-27": {
-   "PageView": 1
+   "PageView": 41,
+   "ViewContent": 13,
+   "AddToCart": 1,
+   "ViewCategory": 10,
+   "InitiateCheckout": 1
   }
  },
- "updated_at": "2026-12-27T09:54:03+00:00"
+ "updated_at": "2026-12-28T09:54:19+00:00"
 }
