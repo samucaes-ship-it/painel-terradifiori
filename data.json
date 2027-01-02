@@ -564,8 +564,10 @@
    "ViewContent": 1
   },
   "2027-01-01": {
-   "PageView": 1
+   "PageView": 25,
+   "ViewCategory": 4,
+   "ViewContent": 5
   }
  },
- "updated_at": "2027-01-01T09:54:21+00:00"
+ "updated_at": "2027-01-02T09:54:09+00:00"
 }
